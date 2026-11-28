@@ -37,6 +37,17 @@ football_sma/
 
 ## Installation et exécution
 
+Sur Ubuntu/Debian récents (Python « externally-managed », PEP 668), créez d'abord
+un environnement virtuel :
+
+```bash
+python3 -m venv .venv             # au besoin : sudo apt install python3-full
+source .venv/bin/activate         # à refaire à chaque nouvelle session
+pip install mesa matplotlib numpy
+```
+
+Sinon, l'installation directe suffit :
+
 ```bash
 pip install mesa matplotlib numpy
 
